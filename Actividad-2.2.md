@@ -26,7 +26,10 @@ Deberá entregar un reporte con los resultados obtenidos y el código empleado p
 > <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act9/Cac9_big.png" width=650>
 
 ## Cloud A01329747
+
 ## Cloud A01731524
+![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act2.2%20VM%20RUNTIME.png)
+![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act2.2%20VM%20RUNTIME%202000.png)
 
 ## Laptop OMEN-15
 ![2 2 4](https://user-images.githubusercontent.com/99850779/203137705-60df6c31-d647-4620-b073-4fd6b60f6a7a.PNG)
@@ -38,7 +41,10 @@ Deberá entregar un reporte con los resultados obtenidos y el código empleado p
 
 
 ## Laptop Fer
-## Laptop Juan
+## Laptop Alienware m15
+![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act2.2%20RUNTIME.png)
+![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act2.2%20RUNTIME%202000.png)
+
 #Link Resultados
 > <br/>
 > Link a la carpeta del repositorio _(A01732412/imagenesA01732412)_:https://github.com/Xuxumin99/MultiCloud/tree/imagenesA01732412/act2.2
