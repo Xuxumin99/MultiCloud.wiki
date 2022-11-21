@@ -35,9 +35,9 @@
 - 18 Hilos:<br />
 > <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Cac3_18.png" width=350>
 
-## Cloud
+## Cloud A01731524
 - 3 Hilos:<br />
-![]()
+
 - 6 Hilos:<br />
 ![]()
 - 9 Hilos:<br />
