@@ -22,8 +22,8 @@ Deberá entregar un reporte con los resultados obtenidos y el código empleado p
 
 
 ## Cloud A00825627
-> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act9/Cac9_big.png" width=650>
 > <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act9/Cac9_small.png" width=650>
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act9/Cac9_big.png" width=650>
 
 ## Cloud A01329747
 ## Cloud A01731524
@@ -31,6 +31,10 @@ Deberá entregar un reporte con los resultados obtenidos y el código empleado p
 ## Laptop OMEN-15
 ![2 2 4](https://user-images.githubusercontent.com/99850779/203137705-60df6c31-d647-4620-b073-4fd6b60f6a7a.PNG)
 ![Captura](https://user-images.githubusercontent.com/99850779/203138196-df4ce36b-e7a5-4185-980e-b32a7f94344f.PNG)
+
+## Hp-Pavillon 15-cw0009la
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act9/Mac9_small.png" width=650>
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act9/Mac9_small.png" width=650>
 
 
 ## Laptop Fer
