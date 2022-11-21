@@ -22,7 +22,10 @@
 > <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act5/Cac5_ROM.png" width=650>
 
 ## Cloud A01329747
+
 ## Cloud A01731524
+![](https://github.com/Xuxumin99/MultiCloud/blob/juan/DISCODUROVM.png)
+
 ## Laptop OMEN-15
 
 ![1 5 1](https://user-images.githubusercontent.com/99850779/203142413-27165f16-f247-47d9-89be-bb36e626c423.PNG)
@@ -34,6 +37,8 @@
 
 ## Laptop Fer
 ## Laptop Juan
+![](https://github.com/Xuxumin99/MultiCloud/blob/juan/DISCODURO.png)
+
 ## Link Resultados
 > <br/>
 > Link a la carpeta del repositorio _(A01732412/imagenesA01732412)_:https://github.com/Xuxumin99/MultiCloud/tree/imagenesA01732412/Act1.5
