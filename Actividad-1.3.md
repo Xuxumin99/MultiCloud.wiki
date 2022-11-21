@@ -1,4 +1,4 @@
-# Actividad 
+# Actividad 1.3
 ### Ejecutar el código de muestra ("Procesadores múltiples en acción") con los siguientes números de threads
 - 3, 6, 9, 12, 15, 18
 
