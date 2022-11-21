@@ -99,17 +99,17 @@
 
 ## Laptop Alienware m15
 - 3 Hilos:<br />
-![]()
+![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act1.3%203.png)
 - 6 Hilos:<br />
-![]()
+![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act1.3%206.png)
 - 9 Hilos:<br />
-![]()
+![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act1.3%209.png)
 - 12 Hilos:<br />
-![]()
+![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act1.3%2012.png)
 - 15 Hilos:<br />
-![]()
+![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act1.3%2015.png)
 - 18 Hilos:<br />
-![]()
+![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act1.3%2018.png)
 
 ## Mi laptop
 - 3 Hilos:<br />
