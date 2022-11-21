@@ -1,3 +1,5 @@
+Descripción: Ejecutar el código de muestra ("Procesadores múltiples en acción") con 3, 6, 9, 12, 15 y 18 threads
+
 # Alan
 ## Cloud
 - 3 Hilos:<br />
