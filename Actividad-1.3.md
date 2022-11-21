@@ -39,15 +39,15 @@
 - 3 Hilos:<br />
 ![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act1.3%20VM%203.png)
 - 6 Hilos:<br />
-![]()
+![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act1.3%20VM%206.png)
 - 9 Hilos:<br />
-![]()
+![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act1.3%20VM%209.png)
 - 12 Hilos:<br />
-![]()
+![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act1.3%20VM%2012.png)
 - 15 Hilos:<br />
-![]()
+![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act1.3%20VM%2015.png)
 - 18 Hilos:<br />
-![]()
+![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act1.3%20VM%2018.png)
 
 ## Cloud
 - 3 Hilos:<br />
