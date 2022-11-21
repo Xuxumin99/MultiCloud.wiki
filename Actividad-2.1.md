@@ -7,6 +7,9 @@
 Como evidencia de la actividad deberá entregar un reporte de los detalles de su experimento para una imagen .bmp normal **(700x700)** y gran formato **(más de 2000 pixeles en ancho o alto)**. Use **malloc** para mejorar el tiempo de ejecución de su programa.
 ***
 Link a la carpeta del repositorio _(A01732412/main)_: https://github.com/Xuxumin99/MultiCloud/tree/main/act2.1
+Link a la carpeta del repositorio _(A00825627/alan)_:https:https://github.com/Xuxumin99/MultiCloud/tree/alan
+Link a la carpeta del repositorio _(A01329747/FerTux)_:https://github.com/Xuxumin99/MultiCloud/tree/FerTux
+Link a la carpeta del repositorio _(A01731524/juan)_: https://github.com/Xuxumin99/MultiCloud/blob/juan/Act2.1.c
 ## Cloud
 
 > ![2 1](https://user-images.githubusercontent.com/99850779/203125172-633e6444-196d-4faa-8258-75da89f6b001.PNG)
@@ -16,12 +19,13 @@ Link a la carpeta del repositorio _(A01732412/main)_: https://github.com/Xuxumin
 
 ## Laptop OMEN-15
 
-
-
-
 > ![2 1 1](https://user-images.githubusercontent.com/99850779/203129117-8efd5e0e-9cfa-4201-ae87-488f3ae2ec74.PNG)
 > ![2 1 1 1](https://user-images.githubusercontent.com/99850779/203129124-e6acae94-dfeb-4866-b62f-3fbce76d3a34.PNG)
 ***
 
 #Link Resultados
-https://github.com/Xuxumin99/MultiCloud/tree/main/act2.1
+
+Link a la carpeta del repositorio _(A01732412/imagenesA01732412)_:https://github.com/Xuxumin99/MultiCloud/tree/imagenesA01732412/act2.1
+Link a la carpeta del repositorio _(A00825627/imagenes)_:hhttps://github.com/Xuxumin99/MultiCloud/tree/images/images/act8
+Link a la carpeta del repositorio _(A01329747/FerTux)_:https://github.com/Xuxumin99/MultiCloud/tree/FerTux
+Link a la carpeta del repositorio _(A01731524/juan)_: https://github.com/Xuxumin99/MultiCloud/tree/juan
