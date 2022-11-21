@@ -28,7 +28,8 @@ Como evidencia de la actividad deberá entregar un reporte de los detalles de su
 
 ## Cloud A01329747
 ## Cloud A01731524
-
+![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act2.1%20VM%20RUNTIME.png)
+![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act2.1%20VM%20RUNTIME%202000.png)
 ## Laptop OMEN-15
 
 > ![2 1 1](https://user-images.githubusercontent.com/99850779/203129117-8efd5e0e-9cfa-4201-ae87-488f3ae2ec74.PNG)
@@ -40,7 +41,10 @@ Como evidencia de la actividad deberá entregar un reporte de los detalles de su
 > <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act8/Mac8_big.png" width=650>
 
 ## Laptop Fer
-## Laptop Juan
+## Laptop Alienware m15
+![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act2.1%20RUNTIME.png)
+![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act2.1%20RUNTIME%202000.png)
+
 #Link Resultados
 > <br/>
 > Link a la carpeta del repositorio _(A01732412/imagenesA01732412)_:https://github.com/Xuxumin99/MultiCloud/tree/imagenesA01732412/act2.1
