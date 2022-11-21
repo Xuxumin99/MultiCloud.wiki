@@ -1,0 +1,27 @@
+# Actividad 2.1
+
+### Desarrollar un programa en **c** que a través de threads permita cambiar una imagen a color en escala de grises además de 
+- a) Invertir con respecto a la horizontal.
+* b) vertical de la imagen. 
+<br/><br/>
+Como evidencia de la actividad deberá entregar un reporte de los detalles de su experimento para una imagen .bmp normal **(700x700)** y gran formato **(más de 2000 pixeles en ancho o alto)**. Use **malloc** para mejorar el tiempo de ejecución de su programa.
+***
+Link a la carpeta del repositorio _(A01732412/main)_: https://github.com/Xuxumin99/MultiCloud/tree/main/act2.1
+## Cloud
+
+> ![2 1](https://user-images.githubusercontent.com/99850779/203125172-633e6444-196d-4faa-8258-75da89f6b001.PNG)
+
+> ![1 2 1](https://user-images.githubusercontent.com/99850779/203125179-9e426f39-26be-483d-8d9f-8a56699fb683.PNG)
+
+
+## Laptop OMEN-15
+
+
+
+
+> ![2 1 1](https://user-images.githubusercontent.com/99850779/203129117-8efd5e0e-9cfa-4201-ae87-488f3ae2ec74.PNG)
+> ![2 1 1 1](https://user-images.githubusercontent.com/99850779/203129124-e6acae94-dfeb-4866-b62f-3fbce76d3a34.PNG)
+***
+
+#Link Resultados
+https://github.com/Xuxumin99/MultiCloud/tree/main/act2.1
