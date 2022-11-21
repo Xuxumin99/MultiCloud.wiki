@@ -53,3 +53,59 @@
 ![]()
 - 18 Hilos:<br />
 ![]()
+
+# Nombre 1
+## Cloud
+- 3 Hilos:<br />
+![]()
+- 6 Hilos:<br />
+![]()
+- 9 Hilos:<br />
+![]()
+- 12 Hilos:<br />
+![]()
+- 15 Hilos:<br />
+![]()
+- 18 Hilos:<br />
+![]()
+## Mi laptop
+- 3 Hilos:<br />
+![]()
+- 6 Hilos:<br />
+![]()
+- 9 Hilos:<br />
+![]()
+- 12 Hilos:<br />
+![]()
+- 15 Hilos:<br />
+![]()
+- 18 Hilos:<br />
+![]()
+
+# Nombre2
+## Cloud
+- 3 Hilos:<br />
+![]()
+- 6 Hilos:<br />
+![]()
+- 9 Hilos:<br />
+![]()
+- 12 Hilos:<br />
+![]()
+- 15 Hilos:<br />
+![]()
+- 18 Hilos:<br />
+![]()
+## Mi laptop
+- 3 Hilos:<br />
+![]()
+- 6 Hilos:<br />
+![]()
+- 9 Hilos:<br />
+![]()
+- 12 Hilos:<br />
+![]()
+- 15 Hilos:<br />
+![]()
+- 18 Hilos:<br />
+![]()
