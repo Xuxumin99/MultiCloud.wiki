@@ -3,7 +3,7 @@
 
 ## Alan
 ### Cloud A00825627
-![](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act4/Cac4.png)
+<img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act4/Cac4.png" width=650px>
 
 ### Hp-Pavillon 15-cw0009la
-![](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act4/Mac4.png)
+<img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act4/Mac4.png" width=650px>
