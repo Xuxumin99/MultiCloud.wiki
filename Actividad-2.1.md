@@ -6,13 +6,13 @@
 <br/><br/>
 Como evidencia de la actividad deberá entregar un reporte de los detalles de su experimento para una imagen .bmp normal **(700x700)** y gran formato **(más de 2000 pixeles en ancho o alto)**. Use **malloc** para mejorar el tiempo de ejecución de su programa.
 ***
-> <br/>
+<br/>
 > Link a la carpeta del repositorio _(A01732412/main)_: [Codigos_Abril](https://github.com/Xuxumin99/MultiCloud/tree/main/act2.1)
-> <br/>
+<br/>
 > Link a la carpeta del repositorio _(A00825627/alan)_:https:https://github.com/Xuxumin99/MultiCloud/tree/alan
-> <br/>
+<br/>
 > Link a la carpeta del repositorio _(A01329747/FerTux)_:https://github.com/Xuxumin99/MultiCloud/tree/FerTux
-> <br/>
+<br/>
 > Link a la carpeta del repositorio _(A01731524/juan)_:https://github.com/Xuxumin99/MultiCloud/blob/juan/Act2.1.c
 
 ## Cloud A01732412
