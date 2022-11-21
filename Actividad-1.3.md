@@ -97,7 +97,7 @@
 > <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Mac3_18.png" width=350>
 
 
-## Mi laptop
+## Laptop Alienware m15
 - 3 Hilos:<br />
 ![]()
 - 6 Hilos:<br />
