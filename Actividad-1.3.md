@@ -5,30 +5,41 @@
 # Alan
 ## Cloud
 - 3 Hilos:<br />
-![](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Mac3_3.png)
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Mac3_3.png" width=650>
+
 - 6 Hilos:<br />
-![](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Cac3_6.png)
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Cac3_6.png" width=350>
+
 - 9 Hilos:<br />
-![](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Cac3_9.png)
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Cac3_6.png" width=350>
+
 - 12 Hilos:<br />
-![](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Cac_3_12.png)
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Cac_3_12.png" width=350>
+
 - 15 Hilos:<br />
-![](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Cac3_15.png)
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Cac3_15.png" width=350>
+
 - 18 Hilos:<br />
-![](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Cac3_18.png)
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Cac3_18.png" width=350>
+
 ## Hp-Pavillon 15-cw0009la
 - 3 Hilos:<br />
-![](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Cac3_3.png)
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Cac3_3.png" width=650>
+
 - 6 Hilos:<br />
-![](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Mac3_6.png)
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Mac3_6.png" width=350>
+
 - 9 Hilos:<br />
-![](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Mac3_9.png)
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Mac3_9.png" width=350>
+
 - 12 Hilos:<br />
-![](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Mac3_12.png)
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Mac3_12.png" width=350>
+
 - 15 Hilos:<br />
-![](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Mac3_15.png)
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Mac3_15.png" width=350>
+
 - 18 Hilos:<br />
-![](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Mac3_18.png)
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Mac3_18.png" width=350>
 
 # Izumi
 ## Cloud
