@@ -48,19 +48,35 @@
 - 18 Hilos:<br />
 ![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act1.3%20VM%2018.png)
 
-## Cloud
+## Cloud A01329747
 - 3 Hilos:<br />
-![]()
+![](
+![imagen](https://user-images.githubusercontent.com/97915390/203178586-452912a2-8013-44e1-88c3-129931625341.png)
+)
 - 6 Hilos:<br />
-![]()
+![](
+![imagen](https://user-images.githubusercontent.com/97915390/203178785-4029986b-8af1-4472-930d-dfa6970199b3.png)
+)
 - 9 Hilos:<br />
-![]()
+![](
+![imagen](https://user-images.githubusercontent.com/97915390/203178857-ef17f059-71b0-4876-8eba-71846aa52168.png)
+)
 - 12 Hilos:<br />
-![]()
+![](
+![imagen](https://user-images.githubusercontent.com/97915390/203178921-be5b7123-0bde-474a-ac52-d2d5aa8e26b0.png)
+)
 - 15 Hilos:<br />
-![]()
+![](
+![imagen](https://user-images.githubusercontent.com/97915390/203178969-d1f6bd0f-4248-4930-9f98-55cacf73a21c.png)
+)
 - 18 Hilos:<br />
-![]()
+![](
+![imagen](https://user-images.githubusercontent.com/97915390/203179041-970c9afc-bc59-4f97-a304-8cfbf8bf2420.png)
+)
+
+---
+---
+---
 
 ## Laptop OMEN-15
 - 3 Hilos:<br />
@@ -112,16 +128,28 @@
 - 18 Hilos:<br />
 ![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act1.3%2018.png)
 
-## Mi laptop
+## Xiaomi Notebook Pro 15
 - 3 Hilos:<br />
-![]()
+![](
+![imagen](https://user-images.githubusercontent.com/97915390/203178503-3c320c32-88ed-49f0-8767-7707dc2dd787.png)
+)
 - 6 Hilos:<br />
-![]()
+![](
+![imagen](https://user-images.githubusercontent.com/97915390/203178515-efa31c97-c849-4f50-bd32-60bbf4b49eb7.png)
+)
 - 9 Hilos:<br />
-![]()
+![](
+![imagen](https://user-images.githubusercontent.com/97915390/203178524-fbbfebd8-9041-4591-9454-cd53193b2655.png)
+)
 - 12 Hilos:<br />
-![]()
+![](
+![imagen](https://user-images.githubusercontent.com/97915390/203178536-03e5118e-87d4-479c-ab78-3bb31ae223d5.png)
+)
 - 15 Hilos:<br />
-![]()
+![](
+![imagen](https://user-images.githubusercontent.com/97915390/203178551-62e79b8e-173c-43a4-960f-d7b2f95faf2a.png)
+)
 - 18 Hilos:<br />
-![]()
+![](
+![imagen](https://user-images.githubusercontent.com/97915390/203178567-01beaf1d-f309-44b5-a8f9-0f0eab00a74b.png)
+)
