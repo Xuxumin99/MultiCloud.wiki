@@ -1,5 +1,4 @@
 # Alan
-
 ## Cloud
 - 3 Hilos:<br />
 ![](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Mac3_3.png)
@@ -26,3 +25,31 @@
 ![](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Mac3_15.png)
 - 18 Hilos:<br />
 ![](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Mac3_18.png)
+
+# Izumi
+## Cloud
+- 3 Hilos:<br />
+![]()
+- 6 Hilos:<br />
+![]()
+- 9 Hilos:<br />
+![]()
+- 12 Hilos:<br />
+![]()
+- 15 Hilos:<br />
+![]()
+- 18 Hilos:<br />
+![]()
+## Mi laptop
+- 3 Hilos:<br />
+![]()
+- 6 Hilos:<br />
+![]()
+- 9 Hilos:<br />
+![]()
+- 12 Hilos:<br />
+![]()
+- 15 Hilos:<br />
+![]()
+- 18 Hilos:<br />
+![]()
