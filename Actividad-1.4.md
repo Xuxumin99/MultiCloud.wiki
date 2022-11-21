@@ -10,6 +10,14 @@
 ### Cloud A01731524
 ![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act1.4%20VM.png)
 
+### Cloud A01329747
+![](https://user-images.githubusercontent.com/97915390/203181834-a6468517-f04f-4469-93ba-075de778f5d3.png)
+
+
+---
+---
+---
+
 ### Hp-Pavillon 15-cw0009la
 <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act4/Mac4.png" width=650px>
 
@@ -18,3 +26,8 @@
 
 ### Laptop Alienware m15
 ![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act1.4.png)
+
+### Xiaomi Notebook Pro 15
+![](https://user-images.githubusercontent.com/97915390/203181545-a69658be-c079-407d-b049-3547959dcc19.png)
+
+
