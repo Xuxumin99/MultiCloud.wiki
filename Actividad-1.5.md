@@ -36,7 +36,7 @@
 > <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act5/Mac5_ROM.png" width=650>
 
 ## Laptop Fer
-## Laptop Juan
+## Laptop Alienware m15
 ![](https://github.com/Xuxumin99/MultiCloud/blob/juan/DISCODURO.png)
 
 ## Link Resultados
