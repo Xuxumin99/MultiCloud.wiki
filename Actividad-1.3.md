@@ -37,7 +37,7 @@
 
 ## Cloud A01731524
 - 3 Hilos:<br />
-
+![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act1.3%20VM%203.png)
 - 6 Hilos:<br />
 ![]()
 - 9 Hilos:<br />
