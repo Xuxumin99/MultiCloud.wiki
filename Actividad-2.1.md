@@ -6,10 +6,14 @@
 <br/><br/>
 Como evidencia de la actividad deberá entregar un reporte de los detalles de su experimento para una imagen .bmp normal **(700x700)** y gran formato **(más de 2000 pixeles en ancho o alto)**. Use **malloc** para mejorar el tiempo de ejecución de su programa.
 ***
-Link a la carpeta del repositorio _(A01732412/main)_: https://github.com/Xuxumin99/MultiCloud/tree/main/act2.1
-Link a la carpeta del repositorio _(A00825627/alan)_:https:https://github.com/Xuxumin99/MultiCloud/tree/alan
-Link a la carpeta del repositorio _(A01329747/FerTux)_:https://github.com/Xuxumin99/MultiCloud/tree/FerTux
-Link a la carpeta del repositorio _(A01731524/juan)_: https://github.com/Xuxumin99/MultiCloud/blob/juan/Act2.1.c
+<br/>
+> Link a la carpeta del repositorio _(A01732412/main)_: https://github.com/Xuxumin99/MultiCloud/tree/main/act2.1
+<br/>
+> Link a la carpeta del repositorio _(A00825627/alan)_:https:https://github.com/Xuxumin99/MultiCloud/tree/alan
+<br/>
+> Link a la carpeta del repositorio _(A01329747/FerTux)_:https://github.com/Xuxumin99/MultiCloud/tree/FerTux
+<br/>
+> Link a la carpeta del repositorio _(A01731524/juan)_: https://github.com/Xuxumin99/MultiCloud/blob/juan/Act2.1.c
 ## Cloud
 
 > ![2 1](https://user-images.githubusercontent.com/99850779/203125172-633e6444-196d-4faa-8258-75da89f6b001.PNG)
@@ -24,8 +28,11 @@ Link a la carpeta del repositorio _(A01731524/juan)_: https://github.com/Xuxumin
 ***
 
 #Link Resultados
-
-Link a la carpeta del repositorio _(A01732412/imagenesA01732412)_:https://github.com/Xuxumin99/MultiCloud/tree/imagenesA01732412/act2.1
-Link a la carpeta del repositorio _(A00825627/imagenes)_:hhttps://github.com/Xuxumin99/MultiCloud/tree/images/images/act8
-Link a la carpeta del repositorio _(A01329747/FerTux)_:https://github.com/Xuxumin99/MultiCloud/tree/FerTux
-Link a la carpeta del repositorio _(A01731524/juan)_: https://github.com/Xuxumin99/MultiCloud/tree/juan
+<br/>
+> Link a la carpeta del repositorio _(A01732412/imagenesA01732412)_:https://github.com/Xuxumin99/MultiCloud/tree/imagenesA01732412/act2.1
+<br/>
+> Link a la carpeta del repositorio _(A00825627/imagenes)_:hhttps://github.com/Xuxumin99/MultiCloud/tree/images/images/act8
+<br/>
+> Link a la carpeta del repositorio _(A01329747/FerTux)_:https://github.com/Xuxumin99/MultiCloud/tree/FerTux
+<br/>
+> Link a la carpeta del repositorio _(A01731524/juan)_: https://github.com/Xuxumin99/MultiCloud/tree/juan
