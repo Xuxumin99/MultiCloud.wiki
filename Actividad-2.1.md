@@ -31,7 +31,8 @@ Como evidencia de la actividad deberá entregar un reporte de los detalles de su
 > ![2 1 1 1](https://user-images.githubusercontent.com/99850779/203129124-e6acae94-dfeb-4866-b62f-3fbce76d3a34.PNG)
 ***
 
-## Laptop Alan
+## Hp-Pavillon 15-cw0009la
+
 ## Laptop Fer
 ## Laptop Juan
 #Link Resultados
