@@ -12,3 +12,5 @@
 
 ### Laptop OMEN-15
 ![1 4C](https://user-images.githubusercontent.com/99850779/203138633-94602c6c-dc0e-4520-b7a9-66c0e25c5a57.PNG)
+
+### Laptop Alienware m15
