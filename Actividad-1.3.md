@@ -63,6 +63,20 @@
 - 18 Hilos:<br />
 ![]()
 
+## Mi laptop
+- 3 Hilos:<br />
+![]()
+- 6 Hilos:<br />
+![]()
+- 9 Hilos:<br />
+![]()
+- 12 Hilos:<br />
+![]()
+- 15 Hilos:<br />
+![]()
+- 18 Hilos:<br />
+![]()
+
 ## Hp-Pavillon 15-cw0009la
 - 3 Hilos:<br />
 > <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Cac3_3.png" width=650>
@@ -82,19 +96,6 @@
 - 18 Hilos:<br />
 > <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Mac3_18.png" width=350>
 
-## Mi laptop
-- 3 Hilos:<br />
-![]()
-- 6 Hilos:<br />
-![]()
-- 9 Hilos:<br />
-![]()
-- 12 Hilos:<br />
-![]()
-- 15 Hilos:<br />
-![]()
-- 18 Hilos:<br />
-![]()
 
 ## Mi laptop
 - 3 Hilos:<br />
