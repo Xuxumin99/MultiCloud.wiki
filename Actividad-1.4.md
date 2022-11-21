@@ -7,6 +7,9 @@
 ### Cloud A01732412
 ![1 4](https://user-images.githubusercontent.com/99850779/203138628-c66a2036-9deb-4ee8-867c-9f3503bc7acd.PNG)
 
+### Cloud A01731524
+
+
 ### Hp-Pavillon 15-cw0009la
 <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act4/Mac4.png" width=650px>
 
