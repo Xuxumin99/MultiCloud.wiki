@@ -1,5 +1,6 @@
-# Descripción
-Ejecutar el código de muestra ("Procesadores múltiples en acción") con 3, 6, 9, 12, 15 y 18 threads
+# Actividad 
+### Ejecutar el código de muestra ("Procesadores múltiples en acción") con los siguientes números de threads
+- 3, 6, 9, 12, 15, 18
 
 # Alan
 ## Cloud
@@ -15,7 +16,7 @@ Ejecutar el código de muestra ("Procesadores múltiples en acción") con 3, 6, 
 ![](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Cac3_15.png)
 - 18 Hilos:<br />
 ![](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Cac3_18.png)
-## Mi laptop
+## Hp-Pavillon 15-cw0009la
 - 3 Hilos:<br />
 ![](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act3/Cac3_3.png)
 - 6 Hilos:<br />
