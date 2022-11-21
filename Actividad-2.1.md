@@ -22,8 +22,8 @@ Como evidencia de la actividad deberá entregar un reporte de los detalles de su
 > ![1 2 1](https://user-images.githubusercontent.com/99850779/203125179-9e426f39-26be-483d-8d9f-8a56699fb683.PNG)
 
 ## Cloud A00825627
-> !["Imagen_pequeña"](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act8/Cac8_small.png)
-> !["Imagen_grande"](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act8/Cac8_big.png)
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act8/Cac8_small.png" width=650>
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act8/Cac8_big.png" width=650>
 
 
 ## Cloud A01329747
@@ -36,8 +36,8 @@ Como evidencia de la actividad deberá entregar un reporte de los detalles de su
 ***
 
 ## Hp-Pavillon 15-cw0009la
-> !["Imagen_pequeña_pav"](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act8/Mac8_small.png)
-> !["Imagen_grande_pav"](https://github.com/Xuxumin99/MultiCloud/blob/images/images/act8/Mac8_big.png)
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act8/Mac8_small.png" width=650>
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act8/Mac8_big.png" width=650>
 
 ## Laptop Fer
 ## Laptop Juan
