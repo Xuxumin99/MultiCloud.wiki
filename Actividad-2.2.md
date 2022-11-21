@@ -1,4 +1,4 @@
-# Actividad 2.1
+# Actividad 2.2
 
 - Usando dos diferentes imágenes **(<700 pixeles por lado y >2000 pixeles por lado) ** realizar el efecto de desenfoque y rotación de la imagen.
 - Debe de **paralelizar la tarea y compara el tiempo de ejecución** con respecto a la tarea realizada sin el uso de threads. Como resultado de su proceso, debe generar 2 archivos .gif (usando algún servicio en la red), con los archivos generados.
@@ -22,6 +22,9 @@ Deberá entregar un reporte con los resultados obtenidos y el código empleado p
 
 
 ## Cloud A00825627
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act9/Cac9_big.png" width=650>
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act9/Cac9_small.png" width=650>
+
 ## Cloud A01329747
 ## Cloud A01731524
 
