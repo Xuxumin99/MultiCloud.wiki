@@ -1,7 +1,7 @@
 ### Desarrollar los programas necesarios para medir:
 1) Velocidad de lecto-escritura de la memoria RAM de su equipo mediante threads en comparación con la cache
 2) Velocidad de lecto-escritura del disco duro de su equipo mediante threads en comparación con la cache
-3) La operación matemática(exponencial, potencia, trigonométrica, etc.) más lenta en comparación con la suma.
+3) La operación matemática (exponencial, potencia, trigonométrica, etc.) más lenta en comparación con la suma.
 
 > <br/>
 > Link a la carpeta del repositorio _(A01732412/main)_:https://github.com/Xuxumin99/MultiCloud/tree/main/Act1.5
@@ -17,6 +17,10 @@
 ![1](https://user-images.githubusercontent.com/99850779/203142659-8a998d17-413b-4d10-a30d-ba18ec018c71.PNG)
 
 ## Cloud A00825627
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act5/Cac5_cache.png" width=650>
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act5/Cac5_RAM.png" width=650>
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act5/Cac5_ROM.png" width=650>
+
 ## Cloud A01329747
 ## Cloud A01731524
 ## Laptop OMEN-15
@@ -24,6 +28,10 @@
 ![1 5 1](https://user-images.githubusercontent.com/99850779/203142413-27165f16-f247-47d9-89be-bb36e626c423.PNG)
 
 ## Hp-Pavillon 15-cw0009la
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act5/Mac5_cache.png" width=650>
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act5/Mac5_RAM.png" width=650>
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act5/Mac5_ROM.png" width=650>
+
 ## Laptop Fer
 ## Laptop Juan
 ## Link Resultados
