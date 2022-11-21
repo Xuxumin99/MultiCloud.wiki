@@ -15,15 +15,15 @@ Como evidencia de la actividad deberá entregar un reporte de los detalles de su
 > <br/>
 > Link a la carpeta del repositorio _(A01731524/juan)_:https://github.com/Xuxumin99/MultiCloud/blob/juan/Act2.1.c
 
-##Cloud A01732412
+## Cloud A01732412
 
 > ![2 1](https://user-images.githubusercontent.com/99850779/203125172-633e6444-196d-4faa-8258-75da89f6b001.PNG)
 
 > ![1 2 1](https://user-images.githubusercontent.com/99850779/203125179-9e426f39-26be-483d-8d9f-8a56699fb683.PNG)
 
-##Cloud A00825627
-##Cloud A01329747
-##Cloud A01731524
+## Cloud A00825627
+## Cloud A01329747
+## Cloud A01731524
 
 ## Laptop OMEN-15
 
@@ -31,7 +31,7 @@ Como evidencia de la actividad deberá entregar un reporte de los detalles de su
 > ![2 1 1 1](https://user-images.githubusercontent.com/99850779/203129124-e6acae94-dfeb-4866-b62f-3fbce76d3a34.PNG)
 ***
 
-##Laptop Alan
+## Laptop Alan
 ## Laptop Fer
 ## Laptop Juan
 #Link Resultados
