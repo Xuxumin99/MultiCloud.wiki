@@ -41,8 +41,8 @@
 > <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act5/Mac5_ROM.png" width=650>
 
 ## Xiaomi Notebook Pro 15
-![](https://user-images.githubusercontent.com/97915390/203183365-ecb2f028-45aa-4fc2-b811-274f07804e9d.png)
-![](https://user-images.githubusercontent.com/97915390/203184861-76cd1eaf-869f-4b42-81df-99ff4c823426.png)
+![](https://user-images.githubusercontent.com/97915390/203185883-17773718-e3c8-4d58-adde-66f315be0110.png)
+![](https://user-images.githubusercontent.com/97915390/203185849-cc821c1e-f212-480f-966f-792628d17dd8.png)
 ![](https://user-images.githubusercontent.com/97915390/203185647-2c964271-f000-49ee-9754-965423d97356.png)
 
 
