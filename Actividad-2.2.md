@@ -37,7 +37,7 @@ Deberá entregar un reporte con los resultados obtenidos y el código empleado p
 
 ## Hp-Pavillon 15-cw0009la
 > <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act9/Mac9_small.png" width=650>
-> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act9/Mac9_small.png" width=650>
+> <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act9/Mac9_big.png" width=650>
 
 
 ## Laptop Fer
