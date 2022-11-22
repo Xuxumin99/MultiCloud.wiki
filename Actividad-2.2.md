@@ -26,6 +26,8 @@ Deberá entregar un reporte con los resultados obtenidos y el código empleado p
 > <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act9/Cac9_big.png" width=650>
 
 ## Cloud A01329747
+![](https://user-images.githubusercontent.com/97915390/203201378-1ae8d1b1-20fa-40ca-91da-ee2af110180e.png)
+![](https://user-images.githubusercontent.com/97915390/203209970-6d66dee3-8bcf-4750-9385-0b351a8a9203.png)
 
 ## Cloud A01731524
 ![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act2.2%20VM%20RUNTIME.png)
@@ -40,7 +42,12 @@ Deberá entregar un reporte con los resultados obtenidos y el código empleado p
 > <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act9/Mac9_big.png" width=650>
 
 
-## Laptop Fer
+## Xiaomi Notebook Pro 15
+![](https://user-images.githubusercontent.com/97915390/203199556-fbddde14-0d3b-474e-89fa-e4fb89092daf.png)
+![](https://user-images.githubusercontent.com/97915390/203209924-f22f44ec-df17-4a8c-97a2-845ed8cb302b.png)
+
+
+
 ## Laptop Alienware m15
 ![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act2.2%20RUNTIME.png)
 ![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act2.2%20RUNTIME%202000.png)
