@@ -44,7 +44,7 @@ Deberá entregar un reporte con los resultados obtenidos y el código empleado p
 
 ## Xiaomi Notebook Pro 15
 ![](https://user-images.githubusercontent.com/97915390/203199556-fbddde14-0d3b-474e-89fa-e4fb89092daf.png)
-![](https://user-images.githubusercontent.com/97915390/203212559-00d3ca3c-878d-496a-b500-6c23bc350998.png)
+![](https://user-images.githubusercontent.com/97915390/203213671-4bc89209-e43d-4378-8944-b5ca0b0a3b00.png)
 
 
 ## Laptop Alienware m15
