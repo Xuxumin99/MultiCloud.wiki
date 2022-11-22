@@ -27,9 +27,19 @@ Como evidencia de la actividad deberá entregar un reporte de los detalles de su
 
 
 ## Cloud A01329747
+![](https://user-images.githubusercontent.com/97915390/203189634-ee511856-9428-4b26-a464-517abc2feaf8.png)
+![](https://user-images.githubusercontent.com/97915390/203189722-b78bbaea-b27e-4f3d-ba1b-307f09df0e14.png)
+
+
+
 ## Cloud A01731524
 ![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act2.1%20VM%20RUNTIME.png)
 ![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act2.1%20VM%20RUNTIME%202000.png)
+
+---
+---
+---
+
 ## Laptop OMEN-15
 
 > ![2 1 1](https://user-images.githubusercontent.com/99850779/203129117-8efd5e0e-9cfa-4201-ae87-488f3ae2ec74.PNG)
@@ -40,7 +50,11 @@ Como evidencia de la actividad deberá entregar un reporte de los detalles de su
 > <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act8/Mac8_small.png" width=650>
 > <img src="https://github.com/Xuxumin99/MultiCloud/blob/images/images/act8/Mac8_big.png" width=650>
 
-## Laptop Fer
+## Xiaomi Notebook Pro 15
+![](https://user-images.githubusercontent.com/97915390/203190403-a7aa3507-317c-4acc-9d74-bad146c90736.png)
+![](https://user-images.githubusercontent.com/97915390/203188876-eb25c2f7-fe25-4954-9e1e-48be5f829da6.png)
+
+
 ## Laptop Alienware m15
 ![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act2.1%20RUNTIME.png)
 ![](https://github.com/Xuxumin99/MultiCloud/blob/juan/Act2.1%20RUNTIME%202000.png)
